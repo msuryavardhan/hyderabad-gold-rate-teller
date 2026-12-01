@@ -4,25 +4,17 @@
   "city": "Hyderabad",
   "purity": "22K",
   "current": {
-    "rate_per_gram": 11645.0,
-    "rate_8g": 93160.0,
-    "rate_10g": 116450.0
+    "rate_per_gram": 11550.0,
+    "rate_8g": 92400.0,
+    "rate_10g": 115500.0
   },
   "change": {
-    "absolute": -75.0,
-    "percentage": -0.64
+    "absolute": 0.0,
+    "percentage": 0.0
   },
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T14:14:05+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-01T21:50:01+00:00",
   "history": [
-    {
-      "date": "2026-09-02",
-      "rate_per_gram": 13935.0
-    },
-    {
-      "date": "2026-09-03",
-      "rate_per_gram": 14240.0
-    },
     {
       "date": "2026-09-04",
       "rate_per_gram": 14360.0
@@ -374,29 +366,29 @@
     {
       "date": "2026-11-30",
       "rate_per_gram": 11645.0
+    },
+    {
+      "date": "2026-12-01",
+      "rate_per_gram": 11550.0
+    },
+    {
+      "date": "2026-12-02",
+      "rate_per_gram": 11550.0
     }
   ],
   "gold_24k": {
     "purity": "24K",
     "current": {
-      "rate_per_gram": 12704.0,
-      "rate_8g": 101632.0,
-      "rate_10g": 127040.0
+      "rate_per_gram": 12600.0,
+      "rate_8g": 100800.0,
+      "rate_10g": 126000.0
     },
     "change": {
-      "absolute": -82.0,
-      "percentage": -0.64
+      "absolute": 0.0,
+      "percentage": 0.0
     },
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "history": [
-      {
-        "date": "2026-09-02",
-        "rate_per_gram": 15202.0
-      },
-      {
-        "date": "2026-09-03",
-        "rate_per_gram": 15535.0
-      },
       {
         "date": "2026-09-04",
         "rate_per_gram": 15666.0
@@ -748,6 +740,14 @@
       {
         "date": "2026-11-30",
         "rate_per_gram": 12704.0
+      },
+      {
+        "date": "2026-12-01",
+        "rate_per_gram": 12600.0
+      },
+      {
+        "date": "2026-12-02",
+        "rate_per_gram": 12600.0
       }
     ]
   },
@@ -762,15 +762,11 @@
       "rate_1kg": 175000.0
     },
     "change": {
-      "absolute": 5.0,
-      "percentage": 2.94
+      "absolute": 0.0,
+      "percentage": 0.0
     },
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "history": [
-      {
-        "date": "2026-09-03",
-        "rate_per_gram": 255.0
-      },
       {
         "date": "2026-09-04",
         "rate_per_gram": 255.0
@@ -1121,6 +1117,14 @@
       },
       {
         "date": "2026-11-30",
+        "rate_per_gram": 175.0
+      },
+      {
+        "date": "2026-12-01",
+        "rate_per_gram": 175.0
+      },
+      {
+        "date": "2026-12-02",
         "rate_per_gram": 175.0
       }
     ]
