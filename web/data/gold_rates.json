@@ -4,21 +4,17 @@
   "city": "Hyderabad",
   "purity": "22K",
   "current": {
-    "rate_per_gram": 11550.0,
-    "rate_8g": 92400.0,
-    "rate_10g": 115500.0
+    "rate_per_gram": 11614.0,
+    "rate_8g": 92912.0,
+    "rate_10g": 116140.0
   },
   "change": {
-    "absolute": 0.0,
-    "percentage": 0.0
+    "absolute": -1.0,
+    "percentage": -0.01
   },
-  "date": "2026-12-02",
-  "updated_at": "2026-12-01T21:50:01+00:00",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T02:55:42+00:00",
   "history": [
-    {
-      "date": "2026-09-04",
-      "rate_per_gram": 14360.0
-    },
     {
       "date": "2026-09-05",
       "rate_per_gram": 14190.0
@@ -369,30 +365,30 @@
     },
     {
       "date": "2026-12-01",
-      "rate_per_gram": 11550.0
+      "rate_per_gram": 11670.0
     },
     {
       "date": "2026-12-02",
-      "rate_per_gram": 11550.0
+      "rate_per_gram": 11615.0
+    },
+    {
+      "date": "2026-12-03",
+      "rate_per_gram": 11614.0
     }
   ],
   "gold_24k": {
     "purity": "24K",
     "current": {
-      "rate_per_gram": 12600.0,
-      "rate_8g": 100800.0,
-      "rate_10g": 126000.0
+      "rate_per_gram": 12670.0,
+      "rate_8g": 101360.0,
+      "rate_10g": 126700.0
     },
     "change": {
-      "absolute": 0.0,
-      "percentage": 0.0
+      "absolute": -1.0,
+      "percentage": -0.01
     },
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "history": [
-      {
-        "date": "2026-09-04",
-        "rate_per_gram": 15666.0
-      },
       {
         "date": "2026-09-05",
         "rate_per_gram": 15480.0
@@ -743,11 +739,15 @@
       },
       {
         "date": "2026-12-01",
-        "rate_per_gram": 12600.0
+        "rate_per_gram": 12731.0
       },
       {
         "date": "2026-12-02",
-        "rate_per_gram": 12600.0
+        "rate_per_gram": 12671.0
+      },
+      {
+        "date": "2026-12-03",
+        "rate_per_gram": 12670.0
       }
     ]
   },
@@ -757,20 +757,16 @@
     "source": "Goodreturns",
     "source_url": "https://www.goodreturns.in/silver-rates/hyderabad.html",
     "current": {
-      "rate_per_gram": 175.0,
-      "rate_100g": 17500.0,
-      "rate_1kg": 175000.0
+      "rate_per_gram": 169.9,
+      "rate_100g": 16990.0,
+      "rate_1kg": 169900.0
     },
     "change": {
-      "absolute": 0.0,
-      "percentage": 0.0
+      "absolute": -0.1,
+      "percentage": -0.06
     },
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "history": [
-      {
-        "date": "2026-09-04",
-        "rate_per_gram": 255.0
-      },
       {
         "date": "2026-09-05",
         "rate_per_gram": 255.0
@@ -1121,11 +1117,15 @@
       },
       {
         "date": "2026-12-01",
-        "rate_per_gram": 175.0
+        "rate_per_gram": 170.0
       },
       {
         "date": "2026-12-02",
-        "rate_per_gram": 175.0
+        "rate_per_gram": 170.0
+      },
+      {
+        "date": "2026-12-03",
+        "rate_per_gram": 169.9
       }
     ]
   }
