@@ -9,16 +9,12 @@
     "rate_10g": 121000.0
   },
   "change": {
-    "absolute": 445.0,
-    "percentage": 3.82
+    "absolute": 0.0,
+    "percentage": 0.0
   },
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05T12:27:35+00:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T12:24:37+00:00",
   "history": [
-    {
-      "date": "2026-09-07",
-      "rate_per_gram": 14130.0
-    },
     {
       "date": "2026-09-08",
       "rate_per_gram": 14240.0
@@ -374,6 +370,10 @@
     {
       "date": "2026-12-05",
       "rate_per_gram": 12100.0
+    },
+    {
+      "date": "2026-12-06",
+      "rate_per_gram": 12100.0
     }
   ],
   "gold_24k": {
@@ -384,15 +384,11 @@
       "rate_10g": 132000.0
     },
     "change": {
-      "absolute": 485.0,
-      "percentage": 3.81
+      "absolute": 0.0,
+      "percentage": 0.0
     },
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "history": [
-      {
-        "date": "2026-09-07",
-        "rate_per_gram": 15415.0
-      },
       {
         "date": "2026-09-08",
         "rate_per_gram": 15535.0
@@ -748,6 +744,10 @@
       {
         "date": "2026-12-05",
         "rate_per_gram": 13200.0
+      },
+      {
+        "date": "2026-12-06",
+        "rate_per_gram": 13200.0
       }
     ]
   },
@@ -765,12 +765,8 @@
       "absolute": 0.0,
       "percentage": 0.0
     },
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "history": [
-      {
-        "date": "2026-09-07",
-        "rate_per_gram": 255.0
-      },
       {
         "date": "2026-09-08",
         "rate_per_gram": 255.0
@@ -1125,6 +1121,10 @@
       },
       {
         "date": "2026-12-05",
+        "rate_per_gram": 175.0
+      },
+      {
+        "date": "2026-12-06",
         "rate_per_gram": 175.0
       }
     ]
