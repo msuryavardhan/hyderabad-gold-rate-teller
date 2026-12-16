@@ -4,16 +4,16 @@
   "city": "Hyderabad",
   "purity": "22K",
   "current": {
-    "rate_per_gram": 11724.0,
-    "rate_8g": 93792.0,
-    "rate_10g": 117240.0
+    "rate_per_gram": 11710.0,
+    "rate_8g": 93680.0,
+    "rate_10g": 117100.0
   },
   "change": {
-    "absolute": -1.0,
-    "percentage": -0.01
+    "absolute": -15.0,
+    "percentage": -0.13
   },
   "date": "2026-12-16",
-  "updated_at": "2026-12-15T23:39:49+00:00",
+  "updated_at": "2026-12-16T14:44:36+00:00",
   "history": [
     {
       "date": "2026-09-18",
@@ -373,19 +373,19 @@
     },
     {
       "date": "2026-12-16",
-      "rate_per_gram": 11724.0
+      "rate_per_gram": 11710.0
     }
   ],
   "gold_24k": {
     "purity": "24K",
     "current": {
-      "rate_per_gram": 12790.0,
-      "rate_8g": 102320.0,
-      "rate_10g": 127900.0
+      "rate_per_gram": 12775.0,
+      "rate_8g": 102200.0,
+      "rate_10g": 127750.0
     },
     "change": {
-      "absolute": -1.0,
-      "percentage": -0.01
+      "absolute": -16.0,
+      "percentage": -0.13
     },
     "date": "2026-12-16",
     "history": [
@@ -747,7 +747,7 @@
       },
       {
         "date": "2026-12-16",
-        "rate_per_gram": 12790.0
+        "rate_per_gram": 12775.0
       }
     ]
   },
@@ -757,13 +757,13 @@
     "source": "Goodreturns",
     "source_url": "https://www.goodreturns.in/silver-rates/hyderabad.html",
     "current": {
-      "rate_per_gram": 164.9,
-      "rate_100g": 16490.0,
-      "rate_1kg": 164900.0
+      "rate_per_gram": 165.0,
+      "rate_100g": 16500.0,
+      "rate_1kg": 165000.0
     },
     "change": {
-      "absolute": -0.1,
-      "percentage": -0.06
+      "absolute": 0.0,
+      "percentage": 0.0
     },
     "date": "2026-12-16",
     "history": [
@@ -1125,7 +1125,7 @@
       },
       {
         "date": "2026-12-16",
-        "rate_per_gram": 164.9
+        "rate_per_gram": 165.0
       }
     ]
   }
