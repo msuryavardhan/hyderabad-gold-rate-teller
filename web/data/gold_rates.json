@@ -4,21 +4,17 @@
   "city": "Hyderabad",
   "purity": "22K",
   "current": {
-    "rate_per_gram": 11710.0,
-    "rate_8g": 93680.0,
-    "rate_10g": 117100.0
+    "rate_per_gram": 11700.0,
+    "rate_8g": 93600.0,
+    "rate_10g": 117000.0
   },
   "change": {
-    "absolute": -15.0,
-    "percentage": -0.13
+    "absolute": -10.0,
+    "percentage": -0.09
   },
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T14:44:36+00:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T10:20:12+00:00",
   "history": [
-    {
-      "date": "2026-09-18",
-      "rate_per_gram": 14155.0
-    },
     {
       "date": "2026-09-19",
       "rate_per_gram": 14285.0
@@ -374,25 +370,25 @@
     {
       "date": "2026-12-16",
       "rate_per_gram": 11710.0
+    },
+    {
+      "date": "2026-12-17",
+      "rate_per_gram": 11700.0
     }
   ],
   "gold_24k": {
     "purity": "24K",
     "current": {
-      "rate_per_gram": 12775.0,
-      "rate_8g": 102200.0,
-      "rate_10g": 127750.0
+      "rate_per_gram": 12764.0,
+      "rate_8g": 102112.0,
+      "rate_10g": 127640.0
     },
     "change": {
-      "absolute": -16.0,
-      "percentage": -0.13
+      "absolute": -11.0,
+      "percentage": -0.09
     },
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "history": [
-      {
-        "date": "2026-09-18",
-        "rate_per_gram": 15442.0
-      },
       {
         "date": "2026-09-19",
         "rate_per_gram": 15584.0
@@ -748,6 +744,10 @@
       {
         "date": "2026-12-16",
         "rate_per_gram": 12775.0
+      },
+      {
+        "date": "2026-12-17",
+        "rate_per_gram": 12764.0
       }
     ]
   },
@@ -765,12 +765,8 @@
       "absolute": 0.0,
       "percentage": 0.0
     },
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "history": [
-      {
-        "date": "2026-09-18",
-        "rate_per_gram": 255.0
-      },
       {
         "date": "2026-09-19",
         "rate_per_gram": 260.0
@@ -1125,6 +1121,10 @@
       },
       {
         "date": "2026-12-16",
+        "rate_per_gram": 165.0
+      },
+      {
+        "date": "2026-12-17",
         "rate_per_gram": 165.0
       }
     ]
