@@ -4,21 +4,17 @@
   "city": "Hyderabad",
   "purity": "22K",
   "current": {
-    "rate_per_gram": 11655.0,
-    "rate_8g": 93240.0,
-    "rate_10g": 116550.0
+    "rate_per_gram": 11485.0,
+    "rate_8g": 91880.0,
+    "rate_10g": 114850.0
   },
   "change": {
-    "absolute": 110.0,
-    "percentage": 0.95
+    "absolute": -170.0,
+    "percentage": -1.46
   },
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T11:29:20+00:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T11:07:06+00:00",
   "history": [
-    {
-      "date": "2026-10-01",
-      "rate_per_gram": 13680.0
-    },
     {
       "date": "2026-10-02",
       "rate_per_gram": 13775.0
@@ -374,25 +370,25 @@
     {
       "date": "2026-12-29",
       "rate_per_gram": 11655.0
+    },
+    {
+      "date": "2026-12-30",
+      "rate_per_gram": 11485.0
     }
   ],
   "gold_24k": {
     "purity": "24K",
     "current": {
-      "rate_per_gram": 12715.0,
-      "rate_8g": 101720.0,
-      "rate_10g": 127150.0
+      "rate_per_gram": 12529.0,
+      "rate_8g": 100232.0,
+      "rate_10g": 125290.0
     },
     "change": {
-      "absolute": 120.0,
-      "percentage": 0.95
+      "absolute": -186.0,
+      "percentage": -1.46
     },
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "history": [
-      {
-        "date": "2026-10-01",
-        "rate_per_gram": 14924.0
-      },
       {
         "date": "2026-10-02",
         "rate_per_gram": 15028.0
@@ -748,6 +744,10 @@
       {
         "date": "2026-12-29",
         "rate_per_gram": 12715.0
+      },
+      {
+        "date": "2026-12-30",
+        "rate_per_gram": 12529.0
       }
     ]
   },
@@ -757,20 +757,16 @@
     "source": "Goodreturns",
     "source_url": "https://www.goodreturns.in/silver-rates/hyderabad.html",
     "current": {
-      "rate_per_gram": 165.0,
-      "rate_100g": 16500.0,
-      "rate_1kg": 165000.0
+      "rate_per_gram": 160.0,
+      "rate_100g": 16000.0,
+      "rate_1kg": 160000.0
     },
     "change": {
-      "absolute": 5.0,
-      "percentage": 3.12
+      "absolute": -5.0,
+      "percentage": -3.03
     },
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "history": [
-      {
-        "date": "2026-10-01",
-        "rate_per_gram": 240.0
-      },
       {
         "date": "2026-10-02",
         "rate_per_gram": 245.0
@@ -1126,6 +1122,10 @@
       {
         "date": "2026-12-29",
         "rate_per_gram": 165.0
+      },
+      {
+        "date": "2026-12-30",
+        "rate_per_gram": 160.0
       }
     ]
   }
